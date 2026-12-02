@@ -127,4 +127,4 @@ int main()
 <img width="1916" height="902" alt="image" src="https://github.com/user-attachments/assets/9f5ebbc1-1433-40df-846a-61cbdb2d391d" />
 
 ## RESULT
-The program
+The program was implemented successfully.
